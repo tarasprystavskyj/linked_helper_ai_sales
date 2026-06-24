@@ -1,0 +1,81 @@
+{
+  "product_description": "a consent-aware Telegram reactivation workflow for warm customer lists that classifies replies by intent, blocker, urgency, owner, and next action",
+  "icp": {
+    "goals": "get a market-read reply from SaaS, ecommerce, marketplace, EdTech, service, CRM, lifecycle, sales automation, or investor profiles",
+    "product_name": "AI Telegram Sales Reactivation Bot",
+    "product_goal": "get a short market-read reply, not sell aggressively",
+    "product_value": "personalized warm-contact reactivation, reply classification, sales gates, and next-step routing",
+    "min_score": 8,
+    "max_reviewed": 30,
+    "custom_fields": {
+      "connection_note": "cs_trb_connection_note",
+      "follow_up_1": "cs_trb_followup_1",
+      "follow_up_2": "cs_trb_followup_2",
+      "comment_first_post": "cs_trb_comment_first_post"
+    },
+    "reject_terms": [
+      "cold email spam",
+      "lead scraping",
+      "casino",
+      "adult",
+      "unrelated crypto",
+      "real estate"
+    ],
+    "scope_keywords": [
+      "saas",
+      "revops",
+      "customer success",
+      "lifecycle",
+      "crm",
+      "retention",
+      "ecommerce",
+      "marketplace",
+      "edtech",
+      "sales automation"
+    ],
+    "authority_keywords": [
+      "founder",
+      "ceo",
+      "co-founder",
+      "head of",
+      "director",
+      "partner",
+      "investor"
+    ],
+    "pain_keywords": [
+      "reactivation",
+      "retention",
+      "dormant",
+      "churn",
+      "lifecycle",
+      "reply routing",
+      "crm",
+      "sales follow-up"
+    ],
+    "relevance_keywords": [
+      "warm leads",
+      "inactive customers",
+      "trial",
+      "demo request",
+      "customer lifecycle",
+      "telegram"
+    ],
+    "buyer_keywords": [
+      "revops",
+      "growth",
+      "sales",
+      "customer success",
+      "lifecycle",
+      "partnerships"
+    ],
+    "connection_note_template": "Hi {first_name}, I am researching consent-aware Telegram reactivation for warm customer lists: reply classification and next-step routing, not bulk messaging. Your work in {context} looked relevant. Open to connecting?",
+    "follow_up_1_template": "Thanks for connecting, {first_name}. I am validating an AI Telegram reactivation product for teams with permissioned warm contacts: old trials, demo requests, inactive customers, or course leads. The value is not just generating a message. It is classifying replies by intent, barrier, urgency, and next human action. In your world, is this a real gap, or is it already handled well enough by CRM/lifecycle tooling?",
+    "follow_up_2_template": "Quick follow-up: the strongest use case may depend on the list type. If you were testing this, would you start with old demo/trial leads, inactive customers, abandoned carts, or CRM reply routing?",
+    "post_comment_template": "Good point on {topic}. In lifecycle messaging, the overlooked part is often what happens after a reply: intent, blocker, owner, and next action.",
+    "comment_variants_without_post_context": [
+      "Useful framing. In reactivation, I think the key question is whether replies turn into prioritized sales/CS actions, not just another campaign metric.",
+      "Good point. The hard part in lifecycle messaging is often the routing after a reply: intent, blocker, owner, and next step.",
+      "This resonates. Warm-contact reactivation only works if the follow-up path is clear after someone responds."
+    ]
+  }
+}

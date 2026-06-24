@@ -1,0 +1,73 @@
+{
+  "product_description": "a crypto futures strategy validation workflow with strategy discovery, backtest review, live/paper checks, and risk discipline",
+  "icp": {
+    "goals": "get a reply and expert reaction, not sell aggressively",
+    "product_name": "crypto futures strategy validation platform",
+    "product_goal": "get a reply and expert reaction, not sell aggressively",
+    "product_value": "strategy discovery, backtests, live/paper checks, and risk review",
+    "min_score": 8,
+    "max_reviewed": 20,
+    "reject_terms": [
+      "recruiter",
+      "hiring",
+      "hr",
+      "real estate",
+      "non-trading",
+      "web3 marketing",
+      "content creator"
+    ],
+    "scope_keywords": [
+      "crypto",
+      "quant",
+      "trading",
+      "derivatives",
+      "market making",
+      "liquidity"
+    ],
+    "authority_keywords": [
+      "founder",
+      "ceo",
+      "co-founder",
+      "head of",
+      "director",
+      "manager",
+      "principal",
+      "partner"
+    ],
+    "pain_keywords": [
+      "backtest",
+      "drawdown",
+      "validation",
+      "risk",
+      "strategy",
+      "execution",
+      "infrastructure"
+    ],
+    "warm_keywords": [
+      "mutual",
+      "referred",
+      "warm",
+      "introduced",
+      "replied",
+      "comment"
+    ],
+    "relevance_keywords": [
+      "crypto futures",
+      "quantitative research",
+      "trader",
+      "fintech",
+      "market data"
+    ],
+    "buyer_keywords": [
+      "investor",
+      "cto",
+      "founder",
+      "ops",
+      "operations",
+      "partner"
+    ],
+    "connection_note_template": "Hi {first_name}, I am building {product_description}. Your background looks directly relevant; I am looking for a practical expert reaction.",
+    "follow_up_1_template": "Thanks for connecting, {first_name}. I am building {product_description} and need a blunt opinion on whether this workflow adds value for your role.",
+    "follow_up_2_template": "Quickly, what is one useful thing and one not-useful thing about this approach for teams like yours?"
+  }
+}

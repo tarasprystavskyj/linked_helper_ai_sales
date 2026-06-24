@@ -1,0 +1,32 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+
+# Local Linked Helper / LinkedIn artifacts
+exports/*
+!exports/.gitkeep
+tmp/
+backups/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.csv
+*.jsonl
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Never publish real campaign runtime data.
+campaigns/**/webhook_inbox/
+campaigns/**/webhook_inbox*/
+campaigns/**/*profiles*
+campaigns/**/*leads*
+campaigns/**/*custom_fields*
+campaigns/**/*prompt_bundle*
+

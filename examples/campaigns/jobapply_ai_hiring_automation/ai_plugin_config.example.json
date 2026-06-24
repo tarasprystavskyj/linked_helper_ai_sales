@@ -1,0 +1,76 @@
+{
+  "product_description": "JobApply, a review-first AI workflow for job seekers and career teams that finds relevant roles, ranks fit, drafts applications, and keeps submission approval with the user",
+  "icp": {
+    "goals": "get a market-read reply from HR tech, career platform, job board, reskilling, outplacement, and future-of-work operators or investors",
+    "product_name": "JobApply",
+    "product_goal": "get a short market-read reply, not sell aggressively",
+    "product_value": "role discovery, fit ranking, tailored application drafts, and human approval before submission",
+    "min_score": 8,
+    "max_reviewed": 30,
+    "custom_fields": {
+      "connection_note": "ja_connection_note",
+      "follow_up_1": "ja_followup_1",
+      "follow_up_2": "ja_followup_2",
+      "comment_first_post": "ja_comment_first_post"
+    },
+    "reject_terms": [
+      "staffing spam",
+      "resume writer",
+      "casino",
+      "adult",
+      "unrelated crypto",
+      "real estate"
+    ],
+    "scope_keywords": [
+      "hr tech",
+      "recruiting",
+      "talent marketplace",
+      "job board",
+      "career",
+      "reskilling",
+      "outplacement",
+      "future of work"
+    ],
+    "authority_keywords": [
+      "founder",
+      "ceo",
+      "co-founder",
+      "head of",
+      "director",
+      "partner",
+      "investor"
+    ],
+    "pain_keywords": [
+      "job search",
+      "application",
+      "candidate experience",
+      "placement",
+      "career transition",
+      "automation",
+      "ai recruiting"
+    ],
+    "relevance_keywords": [
+      "job seeker",
+      "career platform",
+      "talent",
+      "recruiting automation",
+      "workforce transition"
+    ],
+    "buyer_keywords": [
+      "partnerships",
+      "product",
+      "growth",
+      "placement",
+      "investor"
+    ],
+    "connection_note_template": "Hi {first_name}, I am building JobApply, a review-first AI workflow for job seekers and career teams. Your work in {context} looked relevant, and I would value your market read. Open to connecting?",
+    "follow_up_1_template": "Thanks for connecting, {first_name}. I am testing where JobApply fits: a review-first copilot that finds relevant roles, ranks fit, drafts applications, and keeps submission approval with the user. Since you work around {context}, which first path sounds most plausible: career platforms, job boards, reskilling/outplacement teams, or HR tech partners?",
+    "follow_up_2_template": "Quick clarification: JobApply is not mass-apply automation. It is a controlled workflow for better role fit, tailored drafts, and human approval before submission. Who would normally own this kind of workflow: product, placement/growth, or partnerships?",
+    "post_comment_template": "Strong point on {topic}. In job-search automation, the hard part is improving throughput without losing fit, review, or candidate trust.",
+    "comment_variants_without_post_context": [
+      "Useful angle. For application automation, I think the key line is better candidate preparation without turning it into noisy mass apply.",
+      "Good point. In career workflows, the useful automation is the part that improves fit and review quality, not just volume.",
+      "This resonates. The candidate-side challenge is getting more leverage while keeping trust, relevance, and human approval intact."
+    ]
+  }
+}
