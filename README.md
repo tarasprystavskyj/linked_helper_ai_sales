@@ -108,6 +108,6 @@ rg -n "linkedin\.com/(in|sales/lead)|@|cookie|token|secret|password|webhook_inbo
 
 ## License
 
-No license has been applied yet. See [LICENSE_RECOMMENDATION.md](LICENSE_RECOMMENDATION.md).
+This project is licensed under AGPL-3.0. See [LICENSE](LICENSE).
 
-Recommended direction: AGPL-3.0 for community development plus a later commercial dual license for hosted, agency, or proprietary use.
+For future commercial packaging notes, see [LICENSE_RECOMMENDATION.md](LICENSE_RECOMMENDATION.md).

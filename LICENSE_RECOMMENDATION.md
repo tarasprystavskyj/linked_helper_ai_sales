@@ -1,10 +1,10 @@
 # License Recommendation
 
-No license is currently applied.
+The repository is currently licensed under **AGPL-3.0**.
 
 ## Practical Recommendation
 
-Use **AGPL-3.0-or-later** for the public repository, then add a paid commercial license later if companies or agencies want to embed the toolkit in proprietary systems.
+Keep **AGPL-3.0** for the public repository, then add a paid commercial license later if companies or agencies want to embed the toolkit in proprietary systems.
 
 Why:
 
@@ -19,8 +19,8 @@ AGPL-3.0 is less permissive than MIT or Apache-2.0. Some companies avoid AGPL de
 
 ## Suggested Path
 
-1. Keep the repo public but license it intentionally.
-2. Add `LICENSE` with AGPL-3.0-or-later when ready.
+1. Keep the repo public under AGPL-3.0.
+2. Add a commercial-license option when there is paid demand.
 3. Add a simple Developer Certificate of Origin or CLA before accepting larger outside contributions.
 4. Later, offer a commercial license for agencies, hosted deployments, private forks, and support.
 
