@@ -10,6 +10,7 @@ exports/*
 !exports/.gitkeep
 tmp/
 backups/
+analytics/
 *.log
 *.db
 *.sqlite
@@ -29,4 +30,3 @@ campaigns/**/*profiles*
 campaigns/**/*leads*
 campaigns/**/*custom_fields*
 campaigns/**/*prompt_bundle*
-
